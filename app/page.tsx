@@ -4,6 +4,7 @@ import ScrollProgress from "./components/ScrollProgress";
 import TechMarquee from "./components/TechMarquee";
 import LaptopFrame from "./components/LaptopFrame";
 import ContactForm from "./components/ContactForm";
+import GiveawayEmbed from "./components/GiveawayEmbed";
 
 export default function BidsProInternationalWebsite() {
   const stats = [
@@ -93,7 +94,7 @@ export default function BidsProInternationalWebsite() {
             </div>
           </div>
           <nav className="hidden gap-7 text-sm font-medium text-slate-500 md:flex">
-            {[["#services","What We Build"],["#sectors","Industries"],["#why-us","Why Us"],["#case-studies","Case Studies"],["#insights","Insights"],["#contact","Start a Project"]].map(([href, label]) => (
+            {[["#services","What We Build"],["#sectors","Industries"],["#why-us","Why Us"],["#case-studies","Case Studies"],["#giveaway","Giveaway"],["#contact","Start a Project"]].map(([href, label]) => (
               <a key={href} href={href} className="transition hover:text-slate-900">{label}</a>
             ))}
           </nav>
@@ -596,6 +597,27 @@ export default function BidsProInternationalWebsite() {
               </div>
               </Reveal>
             </div>
+          </div>
+        </section>
+
+        {/* ── GIVEAWAY ── */}
+        <section id="giveaway" className="relative overflow-hidden border-y border-slate-100 bg-white">
+          <div className="absolute inset-0" style={{backgroundImage: "radial-gradient(circle at 15% 20%, rgba(34,197,94,0.10) 0%, transparent 45%), radial-gradient(circle at 85% 80%, rgba(16,185,129,0.08) 0%, transparent 45%)"}} />
+          <div className="relative mx-auto max-w-4xl px-6 py-20 lg:py-24">
+            <Reveal className="mx-auto max-w-2xl text-center">
+              <div className="inline-flex items-center gap-2 rounded-full border border-green-100 bg-green-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-green-600">
+                <span>🎁</span> Giveaway
+              </div>
+              <h2 className="mt-4 text-3xl font-bold tracking-tight text-green-700 sm:text-4xl">Win $500 Cash + 5 Bump Lifetime Deals</h2>
+              <p className="mt-4 text-lg leading-8 text-slate-500">
+                Enter for a chance to win $500 in cash plus a lifetime license to Bump — our AI accounts-receivable collection engine. Refer friends to earn bonus entries and boost your odds.
+              </p>
+            </Reveal>
+            <Reveal className="mt-10">
+              <div className="rounded-3xl border border-slate-200 bg-white p-4 shadow-lg sm:p-6">
+                <GiveawayEmbed />
+              </div>
+            </Reveal>
           </div>
         </section>
 
